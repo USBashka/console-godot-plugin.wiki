@@ -1,0 +1,1 @@
+When the plugin is installed, the GDsh singleton added to autoload. This singleton is doing all the job of storing commands, executing them, react to keybindings and showing console window.
